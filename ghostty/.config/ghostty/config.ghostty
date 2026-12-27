@@ -1,0 +1,35 @@
+# ==========================================
+# GHOSTTY CONFIGURATION
+# ==========================================
+
+# Appearance
+theme = light:TokyoNight Storm, dark:TokyoNight Storm
+background-opacity = 0.85
+background-blur = 48
+
+macos-titlebar-style = hidden
+
+# Typography
+font-family = JetBrainsMono Nerd Font
+font-size = 18
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+custom-shader = shaders/ghostty/cursor_warp.glsl
+
+# Window
+window-padding-x = 4
+window-padding-y = 4
+window-padding-balance = false
+
+# Shell
+shell-integration = detect
+
+# Interaction
+macos-option-as-alt = true
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+
+# Terminal
+confirm-close-surface = true

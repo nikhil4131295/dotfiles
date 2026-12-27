@@ -1,5 +1,19 @@
+# macOS
+.DS_Store
+
+# Editor temporary files
 *.swp
 *.swo
 *~
-.DS_Store
-.repro/
+
+# Temporary directories
+.tmp/
+.cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
