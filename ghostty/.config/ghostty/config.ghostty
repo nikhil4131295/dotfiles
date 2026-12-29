@@ -3,7 +3,7 @@
 # ==========================================
 
 # Appearance
-theme = light:TokyoNight Storm, dark:TokyoNight Storm
+theme = light:Light 2026, dark:TokyoNight Storm
 background-opacity = 0.85
 background-blur = 48
 
@@ -15,7 +15,7 @@ font-size = 18
 
 # Cursor
 cursor-style = block
-cursor-style-blink = true
+cursor-style-blink = false
 custom-shader = shaders/ghostty/cursor_warp.glsl
 
 # Window

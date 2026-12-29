@@ -8,9 +8,9 @@
         "height": 20,
         "position": "left",
         "padding": {
-        "top": 3,
-        "left": 2,
-        "right": 5
+            "top": 3,
+            "left": 2,
+            "right": 5
         }
     },
     "display": {
